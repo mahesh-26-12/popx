@@ -1,0 +1,81 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#f3f4f6;
+  font-family:sans-serif;
+}
+
+.mobile-wrapper{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.mobile-screen{
+  width:375px;
+  min-height:812px;
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 0 25px rgba(0,0,0,0.15);
+  padding:25px;
+}
+
+.welcome{
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  height:760px;
+}
+
+.form-page{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+input{
+  padding:14px;
+  border:1px solid #ccc;
+  border-radius:8px;
+}
+
+.primary-btn{
+  background:#6c25ff;
+  color:white;
+  border:none;
+  padding:14px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.secondary-btn{
+  background:#cebafb;
+  color:black;
+  border:none;
+  padding:14px;
+  border-radius:8px;
+  cursor:pointer;
+  margin-top:10px;
+}
+
+.account-page{
+  padding-top:10px;
+}
+
+.profile{
+  display:flex;
+  gap:15px;
+  margin:20px 0;
+}
+
+.profile img{
+  width:70px;
+  height:70px;
+  border-radius:50%;
+}
